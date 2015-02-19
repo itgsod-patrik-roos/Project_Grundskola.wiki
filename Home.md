@@ -10,9 +10,9 @@ En webbutvecklings uppgift där jag ska göra en hemsida åt en grundskola.
 
     1.2 Målgrupp, Personas, Scenarios
 
-    Målgruppen är elevernas föräldrar samt eleverna själva. De behöver i stort sätt samma information medan barnen       är små.
+    Målgruppen är elevernas föräldrar samt eleverna själva. De behöver i stort sätt samma information medan barnen är små      
     De ska kunna hitta information om skolan, hitta elevens schema,kontakt uppgifter till receptionen och övrig personal
-    , sjukanmäla sig.
+    samt sjukanmäla sig.
 
         Senario 1
         En förälder som nyss har flyttat till stan vill söka upp information om skolan och personal. Föräldern kan
@@ -28,4 +28,11 @@ En webbutvecklings uppgift där jag ska göra en hemsida åt en grundskola.
         sidan och hittar numret under en bild på mentorn.
 
 
-###1.3 Mockup ###        
+###1.3 Mockup     
+
+
+
+###1.4 CRAP, Rule of thirds, Målgruppsanpassning###
+
+
+
