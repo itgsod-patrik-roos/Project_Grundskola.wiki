@@ -5,10 +5,12 @@ En webbutvecklings uppgift där jag ska göra en hemsida åt en grundskola.
 1. Planering
 
     1.1 Kundbeskrivning
+
     Kunden är en grundskola med klasser från förskola till årskurs 9.
 
     1.2 Målgrupp, Personas, Scenarios
-    Målgruppen är elevernas föräldrar samt eleverna själva. De behöver i stort sätt samma information medan barnen är små.
+
+    Målgruppen är elevernas föräldrar samt eleverna själva. De behöver i stort sätt samma information medan barnen       är små.
     De ska kunna hitta information om skolan, hitta elevens schema,kontakt uppgifter till receptionen och övrig personal
     , sjukanmäla sig.
 
