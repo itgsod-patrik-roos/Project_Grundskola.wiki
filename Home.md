@@ -1,8 +1,8 @@
-### Welcome to the Project_Grundskola wiki!###
+## Welcome to the Project_Grundskola wiki!##
 
 En webbutvecklings uppgift där jag ska göra en hemsida åt en grundskola.
 
-1. Planering
+###1. Planering###
 
     1.1 Kundbeskrivning
 
@@ -27,5 +27,5 @@ En webbutvecklings uppgift där jag ska göra en hemsida åt en grundskola.
         startsidan men vill även hitta elevens mentors telefonnummer. Föräldern klickar sig till "Vår personal"
         sidan och hittar numret under en bild på mentorn.
 
-        Senario 4
-        
+
+###1.3 Mockup ###        
