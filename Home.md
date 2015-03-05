@@ -1,14 +1,14 @@
-## Welcome to the Project_Grundskola wiki!##
+# Welcome to the Project_Grundskola wiki!#
 
 En webbutvecklings uppgift där jag ska göra en hemsida åt en grundskola.
 
-###1. Planering###
+##1. Planering##
 
-    1.1 Kundbeskrivning
+    1.1. Kundbeskrivning
 
     Kunden är en grundskola med klasser från förskola till årskurs 9.
 
-    1.2 Målgrupp, Personas, Scenarios
+    1.1.2 Målgrupp, Personas, Scenarios
 
     Målgruppen är elevernas föräldrar samt eleverna själva. De behöver i stort sätt samma information medan barnen är små      
     De ska kunna hitta information om skolan, hitta elevens schema,kontakt uppgifter till receptionen och övrig personal
@@ -34,5 +34,5 @@ En webbutvecklings uppgift där jag ska göra en hemsida åt en grundskola.
 
 ###1.4 CRAP, Rule of thirds, Målgruppsanpassning###
 
-
+Jag placerar en tydlig navigationsmeny med få och stora knappar med stor text för att även barnen som har lärt sig att läsa också lätt kan förstå. Jag använder mig också av tydliga rutor med tydliga mellanrum för de olika informationerna som ska finnas på de olika sidorna. De har alla en tydlig rubrik så att även barnen lätt kan förstå. allt som barnen kan behöva kan man även lätt komma åt från startsidan så att de lätt kan hitta.
 
