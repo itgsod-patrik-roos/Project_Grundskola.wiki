@@ -34,5 +34,5 @@ En webbutvecklings uppgift där jag ska göra en hemsida åt en grundskola.
 
 ###1.4 CRAP, Rule of thirds, Målgruppsanpassning###
 
-Jag placerar en tydlig navigationsmeny med få och stora knappar med stor text för att även barnen som har lärt sig att läsa också lätt kan förstå. Jag använder mig också av tydliga rutor med tydliga mellanrum för de olika informationerna som ska finnas på de olika sidorna. De har alla en tydlig rubrik så att även barnen lätt kan förstå. allt som barnen kan behöva kan man även lätt komma åt från startsidan så att de lätt kan hitta.
+Jag placerar en tydlig navigationsmeny med få och stora knappar med stor text för att även barnen som har lärt sig att läsa också lätt kan förstå. Jag använder mig också av tydliga rutor med tydliga mellanrum för de olika informationerna som ska finnas på de olika sidorna. De har alla en tydlig rubrik så att även barnen lätt kan förstå. Allt som barnen kan behöva kan man även lätt komma åt från startsidan så att de lätt kan hitta.
 
